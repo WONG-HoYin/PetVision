@@ -4,7 +4,7 @@ import requests
 from typing import Dict, Optional, Any
 
 import os
-api_key = os.getenv("MISTRAL_API_KEY", "")
+MISTRAL_API_KEY = os.getenv("MISTRAL_API_KEY", "")
 MODEL_ID = "pixtral-12b-2409"
 API_URL = "https://api.mistral.ai/v1/chat/completions"
 
