@@ -38,3 +38,7 @@
 - **LEE Cheuk Man** — CNN Architecture
 - **KWOK Chung Yi** — Data Engineering
 - **CHEUNG Man Ho** — Frontend & UI
+
+## Recognition
+
+🏆 **Grade A final-year project**, selected for [HKMU Best Projects (Yearly Selected 2025-2026)](https://www.hkmu.edu.hk/st/computing/fyp/best-projects/).
